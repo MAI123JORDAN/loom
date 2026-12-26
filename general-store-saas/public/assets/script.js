@@ -71,17 +71,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // These forms intentionally have no backend action yet.
-    document.querySelectorAll('[data-demo-form]').forEach((form) => {
-        form.addEventListener('submit', (event) => {
-            event.preventDefault();
-            const feedback = form.querySelector('[data-form-feedback]');
-            const message = 'Frontend only: connect this form to your PHP controller and database.';
-            if (feedback) feedback.textContent = message;
-            showToast('Form UI is ready. Backend processing is yours to implement.');
-        });
-    });
-
     // Dismiss the dashboard information banner.
     document.querySelector('[data-dismiss-notice]')?.addEventListener('click', (event) => {
         event.currentTarget.closest('.dashboard-notice')?.remove();

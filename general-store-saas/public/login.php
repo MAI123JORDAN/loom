@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-require_once dirname(__DIR__) . '/app/Controllers/AuthController.php';
+require_once __DIR__ . '/app/controllers/PageController.php';
 
-$controller = new AuthController();
-$controller->showLogin();
+$controller = new PageController();
+$controller->login();

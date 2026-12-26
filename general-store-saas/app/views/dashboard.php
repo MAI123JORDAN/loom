@@ -1,5 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f8fc">
+    <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
+    <link rel="stylesheet" href="/assets/style.css">
+    <script src="/assets/script.js" defer></script>
+</head>
+<body class="app-body">
+    <div class="app-layout">
+<aside class="sidebar" id="app-sidebar">
+    <div class="sidebar-top">
+        <a class="brand" href="/dashboard.php">
+            <span class="brand-mark">S</span><span>storeflow<span class="brand-period">.</span></span>
+        </a>
+        <button class="icon-button sidebar-close" type="button" aria-label="Close sidebar" data-sidebar-close>×</button>
+    </div>
+    <div class="workspace-switcher">
+        <span class="workspace-avatar">GM</span>
+        <span class="workspace-meta"><strong>Green Market</strong><small>Business workspace</small></span>
+        <span class="workspace-chevron">⌄</span>
+    </div>
+    <div class="sidebar-label">WORKSPACE</div>
+    <nav class="sidebar-nav" aria-label="Workspace navigation">
+        <a class="sidebar-link active" href="/dashboard.php"><span class="nav-icon">▦</span>Overview</a>
+        <a class="sidebar-link" href="#products" data-demo-link><span class="nav-icon">▤</span>Products <span class="nav-count">128</span></a>
+        <a class="sidebar-link" href="#inventory" data-demo-link><span class="nav-icon">◫</span>Inventory</a>
+        <a class="sidebar-link" href="#sales" data-demo-link><span class="nav-icon">↗</span>Sales</a>
+        <a class="sidebar-link" href="#customers" data-demo-link><span class="nav-icon">♙</span>Customers & debts</a>
+        <a class="sidebar-link" href="#expenses" data-demo-link><span class="nav-icon">↘</span>Expenses</a>
+        <a class="sidebar-link" href="#reports" data-demo-link><span class="nav-icon">▥</span>Reports</a>
+    </nav>
+    <div class="sidebar-label sidebar-label-lower">PREFERENCES</div>
+    <nav class="sidebar-nav" aria-label="Settings navigation">
+        <a class="sidebar-link" href="#settings" data-demo-link><span class="nav-icon">⚙</span>Settings</a>
+        <a class="sidebar-link" href="#help" data-demo-link><span class="nav-icon">?</span>Help & support</a>
+    </nav>
+    <div class="sidebar-bottom">
+        <div class="trial-card">
+            <div class="trial-card-top"><span>FREE TRIAL</span><span class="trial-dot"></span></div>
+            <strong>24 days left</strong>
+            <div class="trial-progress"><span></span></div>
+            <a href="#plans" data-demo-link>Explore plans <span>→</span></a>
+        </div>
+        <a class="profile-row" href="#profile" data-demo-link>
+            <span class="profile-avatar">JD</span>
+            <span class="profile-meta"><strong>Jordan D.</strong><small>Store administrator</small></span>
+            <span class="profile-more">···</span>
+        </a>
+        <a class="sidebar-logout" href="/index.php"><span class="nav-icon">↪</span>Sign out <small>demo link</small></a>
+    </div>
+</aside>
+
+        <div class="app-main-wrap">
+<header class="app-topbar">
+    <div class="topbar-left">
+        <button class="icon-button sidebar-open" type="button" aria-label="Open navigation" data-sidebar-open>☰</button>
+        <div class="breadcrumb"><span>Workspace</span><span class="breadcrumb-separator">/</span><strong>Overview</strong></div>
+    </div>
+    <div class="topbar-actions">
+        <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input type="search" placeholder="Search anything..." aria-label="Search anything">
+            <kbd>⌘ K</kbd>
+        </label>
+        <button class="icon-button notification-button" type="button" aria-label="Notifications" data-toast="No new notifications in this demo.">♧<i></i></button>
+        <div class="topbar-user"><span class="profile-avatar">JD</span><span>Jordan</span><span class="topbar-chevron">⌄</span></div>
+    </div>
+</header>
+
+            <main class="app-main">
 <section class="dashboard-welcome">
-    <div><div class="eyebrow">MONDAY, 26 DECEMBER 2026</div><h1>Good morning, Jordan <span>✦</span></h1><p>Here's what's happening with Green Market today.</p></div>
+    <div><div class="eyebrow"><?= strtoupper(date('l, d F Y')) ?></div><h1>Good morning, Jordan <span>✦</span></h1><p>Here's what's happening with Green Market today.</p></div>
     <div class="welcome-actions"><button class="button button-outline" type="button" data-toast="Date filters will be connected to report queries in the backend.">⌑ <span>Today</span>⌄</button><button class="button button-primary" type="button" data-toast="Connect this button to your sales form.">＋ New sale</button></div>
 </section>
 <div class="dashboard-notice"><span class="notice-icon">✦</span><div><strong>You're exploring the demo workspace.</strong><p>Figures and transactions on this screen are sample data. Connect your PHP/MySQL backend to display real business records.</p></div><button type="button" aria-label="Dismiss notice" data-dismiss-notice>×</button></div>
@@ -21,3 +94,12 @@
     <article class="panel products-panel"><div class="panel-heading"><div><h2>Best-selling products</h2><p>Products moving fastest this week.</p></div><a href="#products" class="panel-link" data-demo-link>View all →</a></div><div class="table-scroll"><table class="data-table"><thead><tr><th>PRODUCT</th><th>UNITS SOLD</th><th>REVENUE</th><th>STATUS</th></tr></thead><tbody><tr><td><span class="product-cell"><i class="product-thumb thumb-orange">🥤</i><span><strong>Mineral water 1.5L</strong><small>Beverages</small></span></span></td><td>86</td><td>₣ 43,000</td><td><span class="status-pill status-good">In stock</span></td></tr><tr><td><span class="product-cell"><i class="product-thumb thumb-green">🍚</i><span><strong>Rice 5kg</strong><small>Groceries</small></span></span></td><td>42</td><td>₣ 84,000</td><td><span class="status-pill status-good">In stock</span></td></tr><tr><td><span class="product-cell"><i class="product-thumb thumb-pink">🧴</i><span><strong>Cooking oil 1L</strong><small>Household</small></span></span></td><td>38</td><td>₣ 38,000</td><td><span class="status-pill status-low">Low stock</span></td></tr><tr><td><span class="product-cell"><i class="product-thumb thumb-purple">🥫</i><span><strong>Tomato paste</strong><small>Groceries</small></span></span></td><td>31</td><td>₣ 15,500</td><td><span class="status-pill status-good">In stock</span></td></tr></tbody></table></div></article>
     <article class="panel activity-panel"><div class="panel-heading"><div><h2>Recent activity</h2><p>Latest updates in your workspace.</p></div><button class="panel-more" type="button" aria-label="More activity options" data-toast="Activity options are not connected in this demo.">···</button></div><div class="activity-list"><div class="activity-item"><span class="activity-icon activity-sale">↗</span><div><strong>New sale recorded</strong><p>Sale #SF-0248 · ₣ 12,500</p><small>Today, 10:42 AM</small></div></div><div class="activity-item"><span class="activity-icon activity-stock">↓</span><div><strong>Stock updated</strong><p>Mineral water 1.5L · +24 units</p><small>Today, 9:18 AM</small></div></div><div class="activity-item"><span class="activity-icon activity-debt">◷</span><div><strong>Customer payment</strong><p>Paul N. · ₣ 5,000 received</p><small>Yesterday, 4:36 PM</small></div></div><div class="activity-item"><span class="activity-icon activity-expense">↘</span><div><strong>Expense recorded</strong><p>Transport · ₣ 2,000</p><small>Yesterday, 1:05 PM</small></div></div></div></article>
 </section>
+
+            </main>
+            <footer class="app-footer">StoreFlow workspace <span>·</span> Demo interface — connect your backend</footer>
+        </div>
+    </div>
+    <div class="sidebar-scrim" data-sidebar-close></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,3 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f8fc">
+    <meta name="description" content="StoreFlow helps small and growing businesses manage stock, sales, cash and customers.">
+    <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
+    <link rel="stylesheet" href="/assets/style.css">
+    <script src="/assets/script.js" defer></script>
+</head>
+<body class="public-body">
+<header class="public-nav-wrap">
+    <nav class="public-nav container" aria-label="Main navigation">
+        <a class="brand" href="/index.php" aria-label="StoreFlow home">
+            <span class="brand-mark">S</span><span>storeflow<span class="brand-period">.</span></span>
+        </a>
+        <button class="icon-button mobile-nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-mobile-nav-toggle>
+            <span></span><span></span><span></span>
+        </button>
+        <div class="public-nav-links" data-mobile-nav>
+            <a href="/index.php#features">Features</a>
+            <a href="/index.php#how-it-works">How it works</a>
+            <a href="/index.php#business-types">Who it's for</a>
+            <div class="nav-mobile-actions">
+                <a class="button button-ghost button-small" href="/login.php">Sign in</a>
+                <a class="button button-primary button-small" href="/signup.php">Start free trial <span aria-hidden="true">→</span></a>
+            </div>
+        </div>
+        <div class="public-nav-actions">
+            <a class="button button-ghost button-small" href="/login.php">Sign in</a>
+            <a class="button button-primary button-small" href="/signup.php">Start free trial <span aria-hidden="true">→</span></a>
+        </div>
+    </nav>
+</header>
+<main>
 <section class="hero-section">
     <div class="container hero-grid">
         <div class="hero-copy">
@@ -18,7 +54,7 @@
             <div class="floating-note note-sales"><span class="note-icon note-icon-green">↗</span><span><small>Sales this week</small><strong>+18.6%</strong></span></div>
             <div class="dashboard-preview">
                 <div class="preview-top"><span class="preview-brand"><i>S</i> storeflow</span><span class="preview-dots">•••</span></div>
-                <div class="preview-heading"><div><small>MONDAY, 26 DECEMBER</small><strong>Good morning, Jordan 👋</strong></div><span class="preview-range">This week⌄</span></div>
+                <div class="preview-heading"><div><small>BUSINESS OVERVIEW PREVIEW</small><strong>Good morning, Jordan 👋</strong></div><span class="preview-range">This week⌄</span></div>
                 <div class="preview-stats">
                     <div><small>Total sales</small><strong>₣ 284,500</strong><span class="positive">↗ 12.8%</span></div>
                     <div><small>Gross profit</small><strong>₣ 78,200</strong><span class="positive">↗ 8.2%</span></div>
@@ -97,3 +133,17 @@
 <section class="trial-section">
     <div class="container trial-banner"><div><div class="eyebrow eyebrow-light">YOUR FIRST MONTH IS ON US</div><h2>Get to know your numbers.</h2><p>Try the StoreFlow experience for 30 days. Set up your store, explore the tools and see what better records can do for your daily work.</p></div><a class="button button-white button-large" href="/signup.php">Start your free trial <span>→</span></a><div class="trial-decoration">30<span>DAYS</span></div></div>
 </section>
+
+</main>
+<footer class="public-footer">
+    <div class="container footer-content">
+        <a class="brand brand-light" href="/">
+            <span class="brand-mark">S</span><span>storeflow<span class="brand-period">.</span></span>
+        </a>
+        <p>Less guesswork. Better-managed businesses.</p>
+        <span class="footer-copy">© <?= date('Y') ?> StoreFlow</span>
+    </div>
+</footer>
+
+</body>
+</html>
