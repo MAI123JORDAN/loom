@@ -22,8 +22,8 @@
 <body class="public-body">
 
     <!-- ==========================================
-        PUBLIC NAVIGATION BAR
-        Contains the brand, navigation links and authentication buttons
+         PUBLIC NAVIGATION BAR
+         Contains the brand, navigation links and authentication buttons
     =========================================== -->
     <header class="public-nav-wrap">
 
@@ -107,13 +107,13 @@
 
 
     <!-- ==========================================
-        MAIN PUBLIC PAGE CONTENT
+         MAIN PUBLIC PAGE CONTENT
     =========================================== -->
     <main>
 
         <!-- ==========================================
-            HERO SECTION
-            Introduces StoreFlow and its main benefits
+             HERO SECTION
+             Introduces StoreFlow and its main benefits
         =========================================== -->
         <section class="hero-section">
 
@@ -344,8 +344,8 @@
 
 
         <!-- ==========================================
-            FEATURES SECTION
-            Highlights the main StoreFlow features
+             FEATURES SECTION
+             Highlights the main StoreFlow features
         =========================================== -->
         <section class="section section-soft" id="features">
 
@@ -618,8 +618,8 @@
 
 
         <!-- ==========================================
-            HOW IT WORKS SECTION
-            Explains the steps involved in using StoreFlow
+             HOW IT WORKS SECTION
+             Explains the steps involved in using StoreFlow
         =========================================== -->
         <section class="section" id="how-it-works">
 
@@ -735,9 +735,9 @@
 
 
         <!-- ==========================================
-            BUSINESS CATEGORIES SECTION
-            Shows the different types of businesses
-            StoreFlow is designed to support
+             BUSINESS CATEGORIES SECTION
+             Shows the different types of businesses
+             StoreFlow is designed to support
         =========================================== -->
         <section class="section section-soft" id="business-types">
 
