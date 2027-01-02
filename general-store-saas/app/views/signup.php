@@ -10,8 +10,8 @@
     <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
 
     <!-- Main stylesheet and JavaScript files -->
-    <link rel="stylesheet" href="../assets/style.css">
-    <script src="../assets/script.js" defer></script>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/script.js" defer></script>
 </head>
 
 <body class="auth-body">
@@ -65,7 +65,7 @@
                 Sends registration details to signup.php
                 using the POST method
             =========================================== -->
-            <form class="auth-form" action="/signup.php" method="POST">
+            <form class="auth-form" action="signup.php" method="POST">
 
                 <!-- First name and last name fields -->
                 <div class="form-two-columns">
@@ -258,6 +258,7 @@
                 <button
                     class="button button-primary button-full button-large"
                     type="submit"
+                    name="submit"
                 >
                     Create my workspace <span>→</span>
                 </button>

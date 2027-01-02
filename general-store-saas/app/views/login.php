@@ -10,8 +10,8 @@
     <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
 
     <!-- Main stylesheet and JavaScript files -->
-    <link rel="stylesheet" href="../assets/style.css">
-    <script src="../assets/script.js" defer></script>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/script.js" defer></script>
 </head>
 
 <body class="auth-body">
@@ -62,7 +62,7 @@
                 Sends the user's credentials to login.php
                 using the POST method
             =========================================== -->
-            <form class="auth-form" action="/login.php" method="POST">
+            <form class="auth-form" action="login.php" method="POST">
 
                 <!-- Email address field -->
                 <label for="login-email">
